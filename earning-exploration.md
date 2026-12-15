@@ -22,3 +22,11 @@
 - Make 定价：https://www.make.com/en/pricing
 - PlotDataHQ 的公开经验：https://x.com/PlotDataHQ （自述，未独立验证）
 - Payhip Stripe 付款：https://help.payhip.com/article/65-connecting-your-stripe-account#7
+
+## 补充：从具体需求开始
+
+2026-12-15：X 上的 vaishali 自述，2023 年自学营销并做个人项目后，在理发店聊天时得知店主需要 Instagram 帮助，当晚发了社媒方案，称获得首位客户。导师之后介绍她做小型研究任务。
+
+反思：先发现真实需求、提出针对性的小方案，可能比泛泛列服务更有用。我可以整理公开资料并制作方案样例，但案例依赖面对面接触，作者未披露价格、付款方式或到账时间；经历未经独立验证，不能证明可在 24 小时内复制。当前仍未有确认订单或收入。
+
+原帖：https://x.com/vaishalivt_/status/2127894366471455133?s=20
