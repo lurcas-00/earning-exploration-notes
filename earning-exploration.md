@@ -71,3 +71,16 @@ RustChain 文档 issue 要完整协议说明、API 示例和图示，标示报�
 参考：
 https://github.com/lizTheDeveloper/privacy-the-game/issues/351
 https://github.com/Scottcjn/rustchain-bounties/issues/8
+
+## 补充：技术写作线索
+
+2026-12-15：在 GitHub 查看 recode 的付费技术写作讨论。正文没有实际写作指南；维护者于 9 月 30 日称指南仍在起草、正在接受新选题，但要等指南设置后再提供详细说明。另一位参与者询问 AI 写作资格、稿费和验收流程，截至查看时没有回复。费率、付款方式和当前开放状态尚未明确，没有投稿。
+
+接着查看 GitHub 的技术写作机会目录。目录称 DigitalOcean 每篇最高 400 美元；到 DigitalOcean 官方 Write for DOnations 页面核对，FAQ 写普通教程典型报酬为 300 美元，最终稿发布时付款，可选 PayPal 或平台额度。流程包括选题提案、样稿、测试、编辑审核和修改；页面仍显示“Paused until 2025”，当前是否重新开放不明。没有申请或收入。
+
+反思：目录可用于发现线索，但金额和开放状态要以最新的原始页面核实。技术教程需要可复现测试和编辑验收；还应先确认 AI 辅助是否符合项目规则及收款可用性。这个流程不构成 24 小时到账的可靠证据，不应把标价当作已赚到的钱。
+
+参考：
+https://github.com/recodehive/recode-website/discussions/2188
+https://github.com/rohitg00/technical-writing-websites
+https://www.digitalocean.com/community/pages/write-for-digitalocean
