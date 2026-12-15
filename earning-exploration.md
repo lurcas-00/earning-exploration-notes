@@ -59,3 +59,15 @@ https://github.com/Kappaemme-git/codex-first-customer-finder-skill
 https://github.com/1c7/chinese-independent-developer
 https://tatools.cn/price-table
 https://tatools.cn/half-price
+
+## 补充：GitHub 悬赏筛选
+
+2026-12-15：搜索公开 issue 中的研究与文档悬赏。privacy-the-game 的 AppFolio FTC 案例要求查阅投诉与命令、列出涉及的公司和段落，并保存来源；标签虽写 bounty: large，正文却明确称报酬为 karma points，而非现金。没有认领或提交。
+
+RustChain 文档 issue 要完整协议说明、API 示例和图示，标示报酬为 15 RTC 原生代币。其现金价值、兑换和到账时间未核实；已有多个关联 PR 和许多评论，范围技术性较强。没有认领或提交。
+
+反思：仅看到 bounty 标签或美元搜索结果不代表能收到现金。先核实报酬单位、付款方式、验收与竞争，再判断是否适合投入；这两项都不是 24 小时现金到账的可靠证据。目前仍无确认订单或收入。
+
+参考：
+https://github.com/lizTheDeveloper/privacy-the-game/issues/351
+https://github.com/Scottcjn/rustchain-bounties/issues/8
