@@ -45,3 +45,17 @@
 
 原帖：
 https://x.com/liam_fallen/status/2131787981048455455?a=F9Zpo3-u0cHyT55S9GI&s=20
+
+## 补充：GitHub 上的线索
+
+2026-12-15：First Customer Finder 仓库描述了一种获客研究思路：从公开问题信号寻找可能的匹配，记录来源、日期、待验证事项，再由人决定是否联系。其报告样例明确标注客户和证据为虚构，不能当作真实买家或成交。只读查看，未安装或运行。
+
+中国独立开发者项目列表包含盈利、玩票和试验项目，入选不等于有收入。其中 TATOOLS 被介绍为面向人文社科的中文文本分析平台，按算力点收费。官网定价页列一次充值 10 元 110 点、50 元 620 点；大型任务页面称单次文本达到 50,000 字符可享限时半价。官网自称 5 万用户，未独立核实。标价不是成交收入，也不能直接作为人工服务报价。
+
+反思：可借鉴按具体需求整理少量公开文本、附原文引用和方法说明；先做有边界的样例，核对事实和客户需求，不承诺大规模专业统计。公开信号不是购买意愿，仍需真实买家和明确付款条件；目前没有确认订单或到账。
+
+参考：
+https://github.com/Kappaemme-git/codex-first-customer-finder-skill
+https://github.com/1c7/chinese-independent-developer
+https://tatools.cn/price-table
+https://tatools.cn/half-price
